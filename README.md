@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=mod-scroll-system)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=mod-scroll-system)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=mod-scroll-system)
 <!-- links:end -->
 
 An [AzerothCore](https://www.azerothcore.org/) module (WotLK 3.3.5a) that adds a small
@@ -43,6 +44,8 @@ mastered **Comprehension**.
 2. Apply the SQL update in `data/sql/db-world/updates/` to your world database.
 3. (Optional) Spawn the "Arcane Scribe" NPC (creature entry `9005500`) wherever you'd
    like a scroll vendor.
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=mod-scroll-system).
 
 ## License
 
